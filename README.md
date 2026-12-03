@@ -65,3 +65,5 @@ AGI的真正标志不是参数规模或推理速度，而是它能否在遗忘�
 
 ---
 Written by the Wild Philosopher (野生哲学家). 
+
+👉 [点击阅读圆认知核心观点论述](./The-Core-of-Circular-Cognition.md)
